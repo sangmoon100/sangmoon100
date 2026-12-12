@@ -20,10 +20,11 @@
 
 ## 📂 Featured Projects (핵심 프로젝트)
 
-### 🀄 [mahjong-hand-simulation](https://github.com)
-> **리치 마작 배패 시뮬레이션 프로그램**
-- 마작의 첫 패(배패) 흐름과 확률을 계산하고 실험할 수 있는 시뮬레이터입니다.
-- **주요 기술**: `TypeScript`를 활용하여 데이터 구조의 안정성을 확보했습니다.
+###📡 **[tech-lens](https://github.com)**
+> 로컬 AI 기반 기술 메일 및 논문 수집·요약 대시보드
+
+* IMAP 메일 연동과 Hugging Face Daily Papers API를 결합하여, 관심 도메인의 기술 뉴스레터와 논문 초록을 자동 필터링·요약해 주는 웹 대시보드입니다.
+* **주요 기술:** `TypeScript`, `Local LLM (LM Studio)`, `Node.js` 기반 비정형 데이터 정제 및 자동화 파이프라인 구축.
 
 ### 🦤 [bobe-chzzk-bot](https://github.com)
 > **네이버 치지직(Chzzk) 채팅 및 방송 관리 봇**
