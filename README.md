@@ -20,7 +20,7 @@
 
 ## 📂 Featured Projects (핵심 프로젝트)
 
-###📡 **[tech-lens](https://github.com)**
+### 📡 **[tech-lens](https://github.com)**
 > 로컬 AI 기반 기술 메일 및 논문 수집·요약 대시보드
 
 * IMAP 메일 연동과 Hugging Face Daily Papers API를 결합하여, 관심 도메인의 기술 뉴스레터와 논문 초록을 자동 필터링·요약해 주는 웹 대시보드입니다.
